@@ -110,6 +110,15 @@ Currently, there are only my C# mods to worry about.
 
 :ok: These mods work without issues.
 
+- **(Cheat) Build Extractors Anywhere**.
+- **(Feat) Add City Names**.
+- **(Feat) Hotbar**.
+- **(Feat) More Cities**. 
+- **(Feat) Navigate to Points of Interest**.
+- **(UI) City Population Label**.
+- **(UI) Live GUI Scaler**.
+- **(UI) Hungarian Translation**. (Magyar fordítás).
+
 ### Not working
 
 :information_source: These mods don't work properly on the client at the moment and will be fixed later. You can keep them for now but they have no effect on the host.
@@ -120,7 +129,7 @@ Currently, there are only my C# mods to worry about.
 - **(Feat) Depot Priority**.
 - **(Feat) Disable Building**.
 - **(Feat) Production Limiter**.
-
+- **(Feat) Go To Exhausted Extractors**.
 
 ### Incompatible
 
