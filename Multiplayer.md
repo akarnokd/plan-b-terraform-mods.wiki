@@ -19,6 +19,14 @@
     - The config file will be under the `BepInEx\config` (for example, `BepInEx\config\akarnokd.planbterraformmods.feataddcitynames.cfg`). You can edit with any text editor.
     - If something stops working, delete the `cfg` file and the mod will create a default one the next time the game is run.
 
+### Doesn't work
+
+Please find the log files and get them to me in some fashion (via Discord or via GitHub issues):
+
+- `%USERPROFILE%\AppData\LocalLow\Gaddy Games\Plan B Terraform\Player.log`
+- `%USERPROFILE%\AppData\LocalLow\Gaddy Games\Plan B Terraform\Player_Host.log`
+- `%USERPROFILE%\AppData\LocalLow\Gaddy Games\Plan B Terraform\Player_Client_<username>.log`
+
 ## Setup
 
 ### Host
@@ -73,8 +81,9 @@ Users = buddy:buddysPassword,dude:dudesPassword
 ### Works
 
 - Level progression.
-- Building
+- Building.
 - Changing recipes.
+- City growth.
 - Drones.
 - Transport ways.
 - Trucks.
@@ -103,7 +112,14 @@ Currently, there are only my C# mods to worry about.
 
 ### Not working
 
-:information_source: These mods don't work on the client at the moment and will be fixed later.
+:information_source: These mods don't work properly on the client at the moment and will be fixed later. You can keep them for now but they have no effect on the host.
+
+- **(Cheat) Edit Ore Cells**. 
+- **(Cheat) Endless Resources**.
+- **(Cheat) Progress Speed**.
+- **(Feat) Depot Priority**.
+- **(Feat) Disable Building**.
+- **(Feat) Production Limiter**.
 
 
 ### Incompatible
