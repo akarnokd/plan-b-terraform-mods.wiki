@@ -65,7 +65,7 @@ Put the host's IP address (either their local address or their UPnP public addre
 ConnectAddress = 192.168.0.101
 ```
 
-Next, find the `Users` section and make sure you have the **same username and password as the host has described in their file.
+Next, find the `Users` section and make sure you have the **same username and password as the host has described in their file**.
 
 ```
 ## The comma separated list of user:password pairs to connect to a game as a client. Spaces ignored.
